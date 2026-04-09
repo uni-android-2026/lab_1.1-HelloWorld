@@ -1,4 +1,4 @@
-package su.ioplock.helloworld;
+package org.michael.helloworld;
 
 import android.os.Bundle;
 import android.view.View;

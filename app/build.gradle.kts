@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace = "su.ioplock.helloworld"
+    namespace = "org.michael.helloworld"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "su.ioplock.helloworld"
+        applicationId = "org.michael.helloworld"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
